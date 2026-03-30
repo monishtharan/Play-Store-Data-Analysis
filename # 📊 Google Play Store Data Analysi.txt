@@ -1,0 +1,78 @@
+# 📊 Google Play Store Data Analysis
+
+## 📌 Project Overview
+This project focuses on analyzing the Google Play Store dataset to extract meaningful insights about apps, user behavior, and market trends. The analysis includes data cleaning, preprocessing, and exploratory data analysis (EDA).
+
+---
+
+## 🎯 Objectives
+- Understand app categories and their distribution
+- Analyze ratings, reviews, and installs
+- Identify trends in pricing and popularity
+- Clean and preprocess raw dataset for accurate insights
+
+---
+
+## 🛠️ Tools & Technologies Used
+- Python 🐍
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+---
+
+## 📂 Dataset
+- Source: Google Play Store Dataset (CSV format)
+- Contains details like:
+  - App Name
+  - Category
+  - Rating
+  - Reviews
+  - Installs
+  - Price
+  - Content Rating
+
+---
+
+## ⚙️ Steps Performed
+
+### 1. Data Cleaning
+- Removed null values
+- Handled missing ratings
+- Converted data types (e.g., installs, price)
+
+### 2. Data Preprocessing
+- Removed duplicates
+- Standardized columns
+- Cleaned inconsistent values
+
+### 3. Exploratory Data Analysis (EDA)
+- Category-wise app distribution
+- Rating vs Reviews analysis
+- Install trends visualization
+- Price distribution insights
+
+---
+
+## 📈 Key Insights
+- Most apps belong to the *Family* and *Game* categories
+- Free apps dominate the Play Store
+- Higher installs do not always mean higher ratings
+- Certain categories show consistent high performance
+
+---
+
+## 📊 Visualizations
+- Bar charts for category distribution
+- Scatter plots for ratings vs reviews
+- Histograms for installs and pricing
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository:
+```bash
+git clone https://github.com/your-username/your-repo-name.git
